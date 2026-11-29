@@ -15,7 +15,7 @@ public final class Settings {
 
     private static final Path FILE = UserData.file("settings.txt");
 
-    public static float sfxVolume = 0.7f;
+    public static float sfxVolume = 0.15f;
     public static float musicVolume = 0.5f;
     public static double textSpeed = 1.0;
     public static boolean typingSounds = true;
@@ -27,16 +27,16 @@ public final class Settings {
      * Extra text magnification on top of the automatic scaling the terminal
      * derives from the screen height. 1.0 leaves the automatic size alone.
      */
-    public static double textScale = 1.0;
+    public static double textScale = 2.0;
 
     /** How much CRT filtering the software shader applies. */
-    public static CrtShader.Preset crt = CrtShader.Preset.OFF;
+    public static CrtShader.Preset crt = CrtShader.Preset.FULL;
 
     /**
      * Filter resolution, 1-3. 1 filters at full resolution; 2 and 3 filter at
      * 1.5x and 2x downsampling, which softens the text.
      */
-    public static int crtQuality = 1;
+    public static int crtQuality = 2;
 
     private Settings() { }
 
